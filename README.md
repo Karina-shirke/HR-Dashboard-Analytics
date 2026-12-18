@@ -28,7 +28,7 @@ The source data is an Excel workbook downloaded from GitHub and analysed in Powe
 
 A high-level view of the workforce, including employee headcount, attrition, age, salary, gender distribution, and job satisfaction.
 
-![HR Analytics Overview](assets/hr-overview.webp)
+![HR Analytics Overview](1.png)
 
 **Key metrics and visuals**
 - Total Employees
@@ -45,7 +45,7 @@ A high-level view of the workforce, including employee headcount, attrition, age
 
 An employee profile page focused on job level, work experience, overtime, distance from home, and business travel. Department and Job Role slicers allow the report to be explored by category.
 
-![Work Profile Dashboard](assets/work-profile.webp)
+![Work Profile Dashboard](2.png)
 
 **Key metrics and visuals**
 - Average Years at Company
@@ -63,7 +63,7 @@ An employee profile page focused on job level, work experience, overtime, distan
 
 A focused view of attrition status and selected factors related to employee experience and retention.
 
-![Attrition and Retention Dashboard](assets/attrition-retention.webp)
+![Attrition and Retention Dashboard](3.png)
 
 **Key visuals**
 - Attrition Status
