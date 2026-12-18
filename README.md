@@ -28,7 +28,7 @@ The source data is an Excel workbook downloaded from GitHub and analysed in Powe
 
 A high-level view of the workforce, including employee headcount, attrition, age, salary, gender distribution, and job satisfaction.
 
-![HR Analytics Overview](1.png)
+![HR Analytics Overview](files/1.png)
 
 **Key metrics and visuals**
 - Total Employees
