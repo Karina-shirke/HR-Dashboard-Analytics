@@ -45,7 +45,7 @@ A high-level view of the workforce, including employee headcount, attrition, age
 
 An employee profile page focused on job level, work experience, overtime, distance from home, and business travel. Department and Job Role slicers allow the report to be explored by category.
 
-![Work Profile Dashboard](2.png)
+![Work Profile Dashboard]
 
 **Key metrics and visuals**
 - Average Years at Company
